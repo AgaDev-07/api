@@ -13,6 +13,9 @@ export class Cache {
 		this.pending = readJsonFileSync<string[]>(PendingCachePath);
 		mods.forEach(mod => this.mods.set(mod.slug, mod));
 	}
+	getMods() {
+		return [...this.mods.values()];
+	}
 
 	hasMod(slug: string) {
 		return this.mods.has(slug);
@@ -40,7 +43,7 @@ export class Cache {
 	updateMod(mod: ModCard) {
 		if (this.hasMod(mod.slug) && !this.isUpdatedMod(mod.slug, mod.dateModified)) return;
 		this.mods.set(mod.slug, mod);
-		writeJsonFileSync(ModsCachePath, [...this.mods.values()]);
+		writeJsonFileSync(ModsCachePath, this.getMods());
 	}
 	/** Only check if has pending 🙃 */
 	hasPending() {

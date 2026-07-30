@@ -1,3 +1,4 @@
+import './src/utils/env.ts';
 import { Scheduler } from './src/services/scheduler.ts';
 import { CurseForgeAPI } from './src/providers/curseforge.ts';
 import { Formatter } from './src/services/formatter.ts';
@@ -5,7 +6,7 @@ import { MCAApi } from './src/providers/mca.ts';
 import { DataBase } from './src/database/index.ts';
 import { StaticAPI } from './src/database/static.ts';
 import { existsSync } from './src/utils/files.ts';
-import './src/utils/env.ts';
+import server from './src/web/index.ts'
 
 const scheduler = new Scheduler(1000 * 60 * 10);
 
@@ -52,3 +53,4 @@ scheduler.on('start', () => {
 });
 
 scheduler.start();
+server(8080, database);

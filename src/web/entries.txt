@@ -1,0 +1,15 @@
+GET /v1/packs
+Parámetro   Tipo    Descripción
+
+search      string  Busca por nombre, slug, descripción y autor
+sort        string  downloads, modified, released, popularity, name
+order       string  asc / desc
+
+GET /v1/packs/type/:(script|texture|addon|skinpack)
+GET /v1/pack/:slug
+
+GET /v1/authors
+GET /v1/author/:name
+GET /v1/author/:name/packs
+
+GET /v1/update

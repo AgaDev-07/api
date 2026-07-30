@@ -24,6 +24,7 @@ export enum ModCardPackType {
 	Addon = 'addon',
 	Texture = 'texture',
 	Script = 'script',
+	SkinPack = 'skinpack',
 }
 export interface ModCard {
 	name: string;

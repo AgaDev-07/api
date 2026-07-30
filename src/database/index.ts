@@ -8,6 +8,15 @@ export class DataBase {
 		if (id < 10) return this.staticApi.getMCAAuthor(id);
 		return this.staticApi.getCurseForgeAuthor(id);
 	}
+	getAuthorFromName(name: string): Author | null {
+		return this.staticApi.getAuthorFromName(name);
+	}
+	hasAuthor(name: string) {
+		return Boolean(this.staticApi.getAuthorFromName(name));
+	}
+	getAuthors(): Author[] {
+		return this.staticApi.getAuthors();
+	}
 	getSlug(pseudoSlug: string): string {
 		return this.staticApi.getSlug(pseudoSlug) ?? pseudoSlug;
 	}
