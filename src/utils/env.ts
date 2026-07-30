@@ -1,5 +1,6 @@
-for (const line of Deno.readTextFileSync('./.env').replace('\r', '').split('\n')) {
-  const [key, ...valueParts] = line.split('=');
-  const value = valueParts.join('=');
-  Deno.env.set(key, value)
+for (const line of Deno.readTextFileSync('./.env').replace('\r', '').split('\n').filter(Boolean)) {
+	const [key, ...valueParts] = line.split('=');
+	if (!key) continue;
+	const value = valueParts.join('=');
+	Deno.env.set(key, value);
 }
