@@ -1,0 +1,572 @@
+[
+	{
+		"name": "AgaCore Only Tool Destructible",
+		"slug": "agacore-only-tool-destructible",
+		"summary": "A Bedrock script component that enforces tool-based block breaking rules with tier checks, Silk Touch logic, custom loot, and durability handling.",
+		"packType": "script",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1519/525/256/256/638986867304718667.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 3948,
+		"curseForgePopularityRank": 100000,
+		"dateReleased": "2025-11-14T03:12:40.69Z",
+		"dateModified": "2025-11-14T08:02:57.617Z",
+		"categories": [
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/156/638893009240426936.png" },
+			{ "name": "Scripts", "slug": "scripts", "iconUrl": "https://media.forgecdn.net/avatars/943/874/638427388295268962.png" }
+		],
+		"files": [
+			{
+				"fileName": "AgaCore-OnlyToolDestructible.mcpack",
+				"downloadUrl": "https://edge.forgecdn.net/files/7219/892/AgaCore-OnlyToolDestructible.mcpack",
+				"gameVersions": ["1.21.122"],
+				"releaseType": 1,
+				"fileLength": 607300,
+				"changelog": ""
+			}
+		]
+	},
+	{
+		"name": "AgaCore Slab",
+		"slug": "agacore-slab",
+		"summary": "A Bedrock script that adds all the necessary behavior for the proper functioning of a custom slab",
+		"packType": "script",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1659/20/256/256/639056922247686893.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 856,
+		"curseForgePopularityRank": 100000,
+		"dateReleased": "2026-02-03T05:17:14.497Z",
+		"dateModified": "2026-02-03T08:51:52.083Z",
+		"categories": [
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/156/638893009240426936.png" },
+			{ "name": "Scripts", "slug": "scripts", "iconUrl": "https://media.forgecdn.net/avatars/943/874/638427388295268962.png" }
+		],
+		"files": [
+			{
+				"fileName": "Slab v1.0.0.mcpack",
+				"downloadUrl": "https://edge.forgecdn.net/files/7569/463/Slab%20v1.0.0.mcpack",
+				"gameVersions": ["1.21.130", "1.21.131", "1.21.132"],
+				"releaseType": 1,
+				"fileLength": 544934,
+				"changelog": "<p>Add (<code>aga:slab</code>) component\nAdd (<code>aga:double_bit</code>) state</p>\n"
+			}
+		]
+	},
+	{
+		"name": "Quark WoodVariants",
+		"slug": "quark-woodvariants",
+		"summary": "Quark textures for Wood Variants addon",
+		"packType": "texture",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1662/245/256/256/639058581065083642.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 1376,
+		"curseForgePopularityRank": 13828,
+		"dateReleased": "2026-02-05T03:16:37.847Z",
+		"dateModified": "2026-02-11T10:18:17.817Z",
+		"categories": [{ "name": "x16", "slug": "x16", "iconUrl": "https://media.forgecdn.net/avatars/943/868/638427385715023783.png" }],
+		"files": [
+			{
+				"fileName": "QuarkWoodVariants v1.0.0.mcpack",
+				"downloadUrl": "https://edge.forgecdn.net/files/7578/35/QuarkWoodVariants%20v1.0.0.mcpack",
+				"gameVersions": ["1.21.120", "1.21.122", "1.21.121", "1.21.123", "1.21.124", "1.21.130", "1.21.131", "1.21.132"],
+				"releaseType": 1,
+				"fileLength": 53721,
+				"changelog": "<ul>\n<li>Add chest textures</li>\n<li>Add bookshelf textures</li>\n<li>Add chest textures for boats</li>\n</ul>\n"
+			}
+		]
+	},
+	{
+		"name": "Aga Home",
+		"slug": "aga-home",
+		"summary": "An add-on that provides teleportation points \"homes\" wherever you've left them",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1558/261/256/256/639011132122740224.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 611,
+		"curseForgePopularityRank": 10800,
+		"dateReleased": "2025-12-27T03:50:34.953Z",
+		"dateModified": "2025-12-28T08:34:35.76Z",
+		"categories": [
+			{ "name": "Survival", "slug": "survival", "iconUrl": "https://media.forgecdn.net/avatars/1376/176/638893018991979073.png" },
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/177/638893019624079362.png" }
+		],
+		"files": [
+			{
+				"fileName": "Homes v1.0.1.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/7383/266/Homes%20v1.0.1.mcaddon",
+				"gameVersions": ["1.21.130"],
+				"releaseType": 1,
+				"fileLength": 10666,
+				"changelog": "<p>Remove script old</p>\n"
+			}
+		]
+	},
+	{
+		"name": "Aga Chisel",
+		"slug": "aga-chisel",
+		"summary": "Adds decorative block variants and chiseling functionality to Minecraft for enhanced building creativity",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1384/739/256/256/638898067072425040.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 15286,
+		"curseForgePopularityRank": 4535,
+		"dateReleased": "2026-02-18T02:30:36.973Z",
+		"dateModified": "2026-02-18T07:35:13.773Z",
+		"categories": [
+			{ "name": "Cosmetics", "slug": "cosmetics", "iconUrl": "https://media.forgecdn.net/avatars/1376/160/638893011170738948.png" }
+		],
+		"files": [
+			{
+				"fileName": "Chisel v0.3.0.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/7642/12/Chisel%20v0.3.0.mcaddon",
+				"gameVersions": ["26.0.02", "26.0"],
+				"releaseType": 1,
+				"fileLength": 565308,
+				"changelog": "<ul>\n<li>Add Redstone Blocks</li>\n</ul>\n"
+			}
+		]
+	},
+	{
+		"name": "AgaCore Redstone",
+		"slug": "agacore-redstone",
+		"summary": "A Bedrock script component that manages custom redstone behavior, propagates power between blocks, and updates block states dynamically.",
+		"packType": "script",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1519/482/256/256/638986838318016413.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 1102,
+		"curseForgePopularityRank": 100000,
+		"dateReleased": "2025-11-14T02:24:32.04Z",
+		"dateModified": "2025-11-14T08:02:48.69Z",
+		"categories": [
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/156/638893009240426936.png" },
+			{ "name": "Scripts", "slug": "scripts", "iconUrl": "https://media.forgecdn.net/avatars/943/874/638427388295268962.png" }
+		],
+		"files": [
+			{
+				"fileName": "AgaCore-Redstone.mcpack",
+				"downloadUrl": "https://edge.forgecdn.net/files/7219/796/AgaCore-Redstone.mcpack",
+				"gameVersions": ["1.21.120", "1.21.122", "1.21.121"],
+				"releaseType": 1,
+				"fileLength": 1184704,
+				"changelog": ""
+			}
+		]
+	},
+	{
+		"name": "AgaCore Chest",
+		"slug": "agacore-chest",
+		"summary": "A Bedrock script that adds fully animated custom chests with external container entities and seamless item handling.",
+		"packType": "script",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1539/860/256/256/638999754209651867.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 1012,
+		"curseForgePopularityRank": 7651,
+		"dateReleased": "2025-11-29T01:20:54.88Z",
+		"dateModified": "2025-12-12T05:26:08.103Z",
+		"categories": [
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/156/638893009240426936.png" },
+			{ "name": "Scripts", "slug": "scripts", "iconUrl": "https://media.forgecdn.net/avatars/943/874/638427388295268962.png" }
+		],
+		"files": [
+			{
+				"fileName": "AgaCore-Chest.mcpack",
+				"downloadUrl": "https://edge.forgecdn.net/files/7273/22/AgaCore-Chest.mcpack",
+				"gameVersions": ["1.21.111", "1.21.114", "1.21.120", "1.21.122", "1.21.121"],
+				"releaseType": 1,
+				"fileLength": 1084516,
+				"changelog": ""
+			}
+		]
+	},
+	{
+		"name": "Aga Bridges",
+		"slug": "aga-bridges",
+		"summary": "Adds a variety of functional and customizable bridges to enhance world traversal and building options.",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1722/450/256/256/639095705644094947.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 4717,
+		"curseForgePopularityRank": 3980,
+		"dateReleased": "2026-04-03T22:46:15.237Z",
+		"dateModified": "2026-04-04T18:46:29.507Z",
+		"categories": [
+			{ "name": "Cosmetics", "slug": "cosmetics", "iconUrl": "https://media.forgecdn.net/avatars/1376/160/638893011170738948.png" }
+		],
+		"files": [
+			{
+				"fileName": "Bridges v0.2.0.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/7870/319/Bridges%20v0.2.0.mcaddon",
+				"gameVersions": ["26.0.02", "26.0", "26.3", "26.10"],
+				"releaseType": 1,
+				"fileLength": 42941,
+				"changelog": "<ul>\n<li>Add Bridges Pier</li>\n<li>Fix unlock recipes</li>\n<li>Update Bridge shears System</li>\n</ul>\n"
+			}
+		]
+	},
+	{
+		"name": "Aga Wood Variants",
+		"slug": "aga-wood-variants",
+		"summary": "Adds wood variants to blocks and items in the game",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1379/35/256/256/638894549914890961.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 23036,
+		"curseForgePopularityRank": 3517,
+		"dateReleased": "2026-05-04T18:40:11.243Z",
+		"dateModified": "2026-05-04T18:46:41.403Z",
+		"categories": [
+			{ "name": "Cosmetics", "slug": "cosmetics", "iconUrl": "https://media.forgecdn.net/avatars/1376/160/638893011170738948.png" },
+			{
+				"name": "Armor, Tools, and Weapons",
+				"slug": "armor-tools-and-weapons",
+				"iconUrl": "https://media.forgecdn.net/avatars/1376/210/638893032951644741.png"
+			},
+			{ "name": "Survival", "slug": "survival", "iconUrl": "https://media.forgecdn.net/avatars/1376/176/638893018991979073.png" },
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/177/638893019624079362.png" }
+		],
+		"files": [
+			{
+				"fileName": "WoodVariants v5.1.0.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/8039/697/WoodVariants%20v5.1.0.mcaddon",
+				"gameVersions": ["26.10"],
+				"releaseType": 1,
+				"fileLength": 3543461,
+				"changelog": "<p>- Add unlock recipes - Fix composter behavior when is filled - Add multiple collisions to composters</p>"
+			}
+		]
+	},
+	{
+		"name": "More TNT (rework)",
+		"slug": "more-tnt-rework",
+		"summary": "A rework of the original More TNT addon, rebuilt for modern versions with restored and expanded explosive content.",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1828/933/256/256/639154319827113743.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 6028,
+		"curseForgePopularityRank": 2829,
+		"dateReleased": "2026-05-26T22:43:59.977Z",
+		"dateModified": "2026-06-02T16:47:51.907Z",
+		"categories": [
+			{
+				"name": "Armor, Tools, and Weapons",
+				"slug": "armor-tools-and-weapons",
+				"iconUrl": "https://media.forgecdn.net/avatars/1376/210/638893032951644741.png"
+			},
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/177/638893019624079362.png" },
+			{ "name": "Technology", "slug": "technology", "iconUrl": "https://media.forgecdn.net/avatars/1376/213/638893034024725751.png" }
+		],
+		"files": [
+			{
+				"fileName": "MoreTNT v1.0.0.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/8151/548/MoreTNT%20v1.0.0.mcaddon",
+				"gameVersions": ["26.11", "26.12", "26.20", "26.13"],
+				"releaseType": 2,
+				"fileLength": 1891481,
+				"changelog": "<ul>\n<li>Rework Blocks Behavior</li>\n<li>Rework Items Behavior</li>\n<li>Update Entities Behavior</li>\n<li>Replace blockEvents to Scripting</li>\n<li>Replace Items Events to Scripting</li>\n<li>Implement '<em>aga_tnt:generate_explosion</em>' Custom Component</li>\n<li>Change functions to Scripting</li>\n</ul>\n"
+			}
+		]
+	},
+	{
+		"name": "Aga Iron Chest",
+		"slug": "aga-iron-chest",
+		"summary": "Iron Chest is an addon that adds upgradable chests made of iron, gold, diamond, crystal, obsidian, and netherite, along with separate upgrade items.",
+		"packType": "addon",
+		"logo": "https://media.forgecdn.net/avatars/thumbnails/1415/460/256/256/638917049772643467.png",
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"downloadCount": 41109,
+		"curseForgePopularityRank": 2399,
+		"dateReleased": "2025-11-04T21:01:36.967Z",
+		"dateModified": "2025-11-04T21:04:15.647Z",
+		"categories": [
+			{ "name": "Utility", "slug": "utility", "iconUrl": "https://media.forgecdn.net/avatars/1376/177/638893019624079362.png" }
+		],
+		"files": [
+			{
+				"fileName": "IronChest-v5.0.1.mcaddon",
+				"downloadUrl": "https://edge.forgecdn.net/files/7186/878/IronChest-v5.0.1.mcaddon",
+				"gameVersions": ["1.21.114", "1.21.101", "1.21.100", "1.21.111", "1.21.120"],
+				"releaseType": 1,
+				"fileLength": 980915,
+				"changelog": "<h3>🇺🇸 English</h3>\n<p>*&nbsp; &nbsp;<strong>Fix texture</strong>: A problem that prevented importing the texture has been fixed..</p>\n<h3>🇲🇽 Espa&ntilde;ol</h3>\n<p>*&nbsp; &nbsp;<strong>Arreglo de textura</strong>: Se arreglo un problema que impedia importar la textura.</p>"
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2022-10-06T01:44:38",
+		"dateReleased": "2023-02-16T15:50:27",
+		"name": "Waila",
+		"packType": "addon",
+		"slug": "waila",
+		"downloadCount": -1,
+		"logo": "https://mca.agacraft.dev/source/image/addon/Waila/icon.png",
+		"summary": "addon.Waila.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/s3c7q2cpa67w5ht/Waila.mcaddon/file",
+				"fileName": "Waila v1.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			},
+			{
+				"downloadUrl": "https://www.mediafire.com/file/29pk7dgsazyg27s/Waila-2.0.0.mcaddon/file",
+				"fileName": "Waila v2.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			},
+			{
+				"downloadUrl": "https://www.mediafire.com/file/qx868qji5h0g78l/Waila-2.0.1.mcaddon/file",
+				"fileName": "Waila v2.0.1.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			},
+			{
+				"downloadUrl": "https://www.mediafire.com/file/kodxdkz3t3i65rt/Waila-3.0.0.mcaddon/file",
+				"fileName": "Waila v3.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2022-09-19T23:11:30",
+		"dateReleased": "2022-09-19T23:11:30",
+		"name": "Animaciones",
+		"packType": "textura",
+		"slug": "animaciones",
+		"downloadCount": -1,
+		"summary": "addon.Animaciones.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/3e3d7qr8dbcjr3f/animations.mcpack/file",
+				"fileName": "Animaciones v1.0.0.mcpack",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2022-07-21T01:36:29",
+		"dateReleased": "2022-07-21T01:36:29",
+		"name": "Home Jun",
+		"packType": "addon",
+		"slug": "home-jun",
+		"downloadCount": -1,
+		"logo": "https://mca.agacraft.dev/source/image/addon/Home-Jun/icon.png",
+		"summary": "addon.Home-Jun.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/0hnrnbcqpk3gdpz/Home_seo.mcaddon/file",
+				"fileName": "Home Jun v1.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2021-06-10T19:36:27",
+		"dateReleased": "2021-06-10T19:36:27",
+		"name": "Escudo secundario",
+		"packType": "textura",
+		"slug": "escudo-secundario",
+		"downloadCount": -1,
+		"logo": "https://mca.agacraft.dev/source/image/textura/Escudo-secundario/icon.png",
+		"summary": "addon.Escudo-secundario.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/ap37rj07w05lxew/Escudo_secundario.mcpack/file",
+				"fileName": "Escudo secundario v1.0.0.mcpack",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2021-04-25T20:28:00",
+		"dateReleased": "2021-04-25T20:28:00",
+		"name": "ChoesinCraft",
+		"packType": "addon",
+		"slug": "choesincraft",
+		"downloadCount": -1,
+		"logo": "https://mca.agacraft.dev/source/image/addon/ChoesinCraft/icon.png",
+		"summary": "addon.ChoesinCraft.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/du063qv9gtiosxo/ChoesinCraft.mcaddon/file",
+				"fileName": "ChoesinCraft v1.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	},
+	{
+		"authors": [
+			{
+				"curseforgeId": 129866893,
+				"mcaId": 0,
+				"name": "Adrian07YT",
+				"githubUrl": "https://github.com/AgaDev-07",
+				"youtubeURL": "https://www.youtube.com/@AdrianCraft07"
+			}
+		],
+		"categories": [],
+		"curseForgePopularityRank": -1,
+		"dateModified": "2022-04-27T02:17:29",
+		"dateReleased": "2022-04-27T02:17:29",
+		"name": "Fundas de equipamiento",
+		"packType": "addon",
+		"slug": "fundas-de-equipamiento",
+		"downloadCount": -1,
+		"logo": "https://mca.agacraft.dev/source/image/addon/Fundas-de-equipamiento/icon.png",
+		"summary": "addon.Fundas-de-equipamiento.versions.1-0-0.description",
+		"files": [
+			{
+				"downloadUrl": "https://www.mediafire.com/file/wv8p3259uxkt7ry/Fundas-de-equipamento.mcaddon/file",
+				"fileName": "Fundas de equipamiento v1.0.0.mcaddon",
+				"gameVersions": [],
+				"fileLength": -1
+			}
+		]
+	}
+]
