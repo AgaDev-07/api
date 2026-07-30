@@ -61,7 +61,7 @@ export class Formatter {
 		const authorInfo = this.db.getAuthor(author.id) ?? author;
 		return authorInfo;
 	}
-  /** Parse a CurseForge mod to common type */
+	/** Parse a CurseForge mod to common type */
 	async parseMod(mod: Mod, getChangelog: (modId: Id, fileId: Id) => Promise<string>): Promise<ModCard> {
 		return {
 			name: mod.name,
@@ -97,7 +97,7 @@ export class Formatter {
 			),
 		};
 	}
-  /** Parse a MCA pack to common type */
+	/** Parse a MCA pack to common type */
 	parsePack(pack: Pack): ModCard {
 		return {
 			authors: [
@@ -106,8 +106,8 @@ export class Formatter {
 			],
 			categories: [],
 			curseForgePopularityRank: -1,
-			dateModified: pack.versions[0]?.date,
-			dateReleased: pack.versions[pack.versions.length - 1]?.date,
+			dateModified: pack.versions[pack.versions.length - 1]?.date,
+			dateReleased: pack.versions[0]?.date,
 			name: pack.name,
 			packType: pack.type,
 			slug: pack.name.toLowerCase().replace(/\s+/g, '-'),

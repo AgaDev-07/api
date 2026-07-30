@@ -5,7 +5,7 @@ import { MCAApi } from './src/providers/mca.ts';
 import { DataBase } from './src/database/index.ts';
 import { StaticAPI } from './src/database/static.ts';
 import { existsSync } from './src/utils/files.ts';
-import './src/utils/env.ts'
+import './src/utils/env.ts';
 
 const scheduler = new Scheduler(1000 * 60 * 10);
 
@@ -18,7 +18,7 @@ const formatter = new Formatter(database);
 
 const getChangelog = (a: Id, b: Id) => curseForgeAPI.fetchChangelog(a, b);
 
-scheduler.on('interval', () => {
+scheduler.on('interval', async () => {
 	if (existsSync('./static/reload')) {
 		Deno.removeSync('./static/reload');
 		staticApi.reload();
@@ -27,20 +27,16 @@ scheduler.on('interval', () => {
 	const mods = curseForgeAPI.fetchMods({ gameId: '78022', authorId: '129866893' });
 	const packs = mcaAPI.fetchPacks();
 
-	mods.then(x =>
-		x.forEach(async mod => {
-			const isUpdated = database.cache.isUpdatedMod(mod.slug, mod.dateModified);
-			if (isUpdated) scheduler.emit('modUpdate', await formatter.parseMod(mod, getChangelog));
-		}),
-	);
-	packs.then(x =>
-		x.forEach(pack => {
-			const pseudoSlug = pack.name.toLowerCase().replace(/\s+/g, '-');
-			const slug = database.getSlug(pseudoSlug);
-			const isUpdated = database.cache.isUpdatedMod(slug, pack.versions[0]?.date);
-			if (isUpdated) scheduler.emit('modUpdate', formatter.parsePack(pack));
-		}),
-	);
+	for (const mod of await mods) {
+		const isUpdated = database.cache.isUpdatedMod(mod.slug, mod.dateModified);
+		if (isUpdated) scheduler.emit('modUpdate', await formatter.parseMod(mod, getChangelog));
+	}
+	for (const pack of await packs) {
+		const pseudoSlug = pack.name.toLowerCase().replace(/\s+/g, '-');
+		const slug = database.getSlug(pseudoSlug);
+		const isUpdated = database.cache.isUpdatedMod(slug, pack.versions[0]?.date);
+		if (isUpdated) scheduler.emit('modUpdate', formatter.parsePack(pack));
+	}
 });
 
 scheduler.on('modUpdate', mod => {

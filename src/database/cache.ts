@@ -38,7 +38,7 @@ export class Cache {
 	 * @param mod The mod to try update
 	 */
 	updateMod(mod: ModCard) {
-		if (this.hasMod(mod.slug) && this.isUpdatedMod(mod.slug, mod.dateModified)) return;
+		if (this.hasMod(mod.slug) && !this.isUpdatedMod(mod.slug, mod.dateModified)) return;
 		this.mods.set(mod.slug, mod);
 		writeJsonFileSync(ModsCachePath, [...this.mods.values()]);
 	}
