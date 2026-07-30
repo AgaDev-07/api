@@ -1,5 +1,5 @@
 import type { ModCard } from '../services/formatter.ts';
-import { readJsonFileSync, writeJsonFileSync } from '../utils/files.ts';
+import { existsSync, readJsonFileSync, writeJsonFileSync } from '../utils/files.ts';
 
 const ModsCachePath = './cache/mods.json';
 const PendingCachePath = './cache/update-queue.json';
@@ -9,6 +9,7 @@ export class Cache {
 	private mods = new Map<string, ModCard>();
 	private pending: string[];
 	constructor() {
+		if(!existsSync('./cache')) Deno.mkdirSync('./cache');
 		const mods = readJsonFileSync<ModCard[]>(ModsCachePath);
 		this.pending = readJsonFileSync<string[]>(PendingCachePath);
 		mods.forEach(mod => this.mods.set(mod.slug, mod));
