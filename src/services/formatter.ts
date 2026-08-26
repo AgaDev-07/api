@@ -1,9 +1,9 @@
-import type { DataBase } from '../database/index.ts';
-import type { Author } from '../database/static.ts';
 import type { Mod, ModAuthor } from '../providers/curseforge.ts';
 import type { Pack } from '../providers/mca.ts';
 
-const UNKNOWN_AUTHOR: Author = { name: 'unknown' };
+import type { authors } from '../database/schema.ts';
+
+const UNKNOWN_AUTHOR: typeof authors.$inferInsert = { name: 'unknown' };
 
 export interface ModCardAuthor {
 	name: string;
@@ -20,7 +20,7 @@ export interface ModCardFile {
 	gameVersions: VersionString[];
 	fileLength?: number;
 }
-export enum ModCardPackType {
+export const enum ModCardPackType {
 	Addon = 'addon',
 	Texture = 'texture',
 	Script = 'script',
@@ -35,8 +35,8 @@ export interface ModCard {
 	authors: ModCardAuthor[];
 	downloadCount: number;
 	curseForgePopularityRank: number;
-	dateReleased: DateString;
-	dateModified: DateString;
+	dateReleased: Date;
+	dateModified: Date;
 	categories: ModCardCategory[];
 	files: ModCardFile[];
 }
@@ -56,14 +56,26 @@ export function parseModType(mod: Mod['classId']): ModCardPackType {
 
 /** This class is a CurseForge mods and MCA packs formatter to a common type */
 export class Formatter {
-	constructor(private db: DataBase) {}
 	/** Get a mod author to a common api */
-	parseAuthors(author: ModAuthor): ModCardAuthor {
-		const authorInfo = this.db.getAuthor(author.id) ?? author;
-		return authorInfo;
+	static async parseAuthors(author: ModAuthor): Promise<ModCardAuthor> {
+		return ((await this.getAuthorFromId(author.id)) as unknown as ModAuthor) ?? author;
+	}
+	static async getAuthorFromId(id: Id) {
+		(await (await import('../database/db.ts')).getAuthorFromId(id)) as unknown as ModAuthor
 	}
 	/** Parse a CurseForge mod to common type */
-	async parseMod(mod: Mod, getChangelog: (modId: Id, fileId: Id) => Promise<string>): Promise<ModCard> {
+	static async parseMod(mod: Mod, getChangelog: (modId: Id, fileId: Id) => Promise<string>): Promise<ModCard> {
+		const authors = Promise.all(mod.authors.map(a => this.parseAuthors(a)));
+		const files = Promise.all(
+			mod.latestFiles.map(async file => ({
+				fileName: file.fileName,
+				downloadUrl: file.downloadUrl,
+				gameVersions: file.gameVersions,
+				releaseType: file.releaseType,
+				fileLength: file.fileLength,
+				changelog: await getChangelog(mod.id, file.id),
+			})),
+		);
 		return {
 			name: mod.name,
 			slug: mod.slug,
@@ -72,43 +84,36 @@ export class Formatter {
 
 			logo: mod.logo.thumbnailUrl,
 
-			authors: mod.authors.map(a => this.parseAuthors(a)),
-
+			
 			downloadCount: mod.downloadCount,
 			curseForgePopularityRank: mod.gamePopularityRank,
-
-			dateReleased: mod.dateReleased,
-			dateModified: mod.dateModified,
-
+			
+			dateReleased: new Date(mod.dateReleased),
+			dateModified: new Date(mod.dateModified),
+			
 			categories: mod.categories.map(category => ({
 				name: category.name,
 				slug: category.slug,
 				iconUrl: category.iconUrl,
 			})),
-
-			files: await Promise.all(
-				mod.latestFiles.map(async file => ({
-					fileName: file.fileName,
-					downloadUrl: file.downloadUrl,
-					gameVersions: file.gameVersions,
-					releaseType: file.releaseType,
-					fileLength: file.fileLength,
-					changelog: await getChangelog(mod.id, file.id),
-				})),
-			),
+			
+			authors: await authors,
+			files: await files,
 		};
 	}
 	/** Parse a MCA pack to common type */
-	parsePack(pack: Pack): ModCard {
+	static async parsePack(pack: Pack): Promise<ModCard> {
+		const authorsPromises = [
+				this.getAuthorFromId(pack.author) ?? UNKNOWN_AUTHOR,
+				...(pack.collaborators?.map(async collabId => (await this.getAuthorFromId(collabId)) ?? UNKNOWN_AUTHOR) || []),
+			] as Promise<ModCardAuthor>[];
+		const authors = Promise.all(authorsPromises)
 		return {
-			authors: [
-				this.db.getAuthor(pack.author) ?? UNKNOWN_AUTHOR,
-				...(pack.collaborators?.map(collabId => this.db.getAuthor(collabId) ?? UNKNOWN_AUTHOR) || []),
-			],
+			authors: await authors,
 			categories: [],
 			curseForgePopularityRank: -1,
-			dateModified: pack.versions[pack.versions.length - 1]?.date,
-			dateReleased: pack.versions[0]?.date,
+			dateModified: new Date(pack.versions[pack.versions.length - 1]?.date),
+			dateReleased: new Date(pack.versions[0]?.date),
 			name: pack.name,
 			packType: pack.type,
 			slug: pack.name.toLowerCase().replace(/\s+/g, '-'),
