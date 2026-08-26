@@ -6,6 +6,9 @@
 		"pg": "npm:pg@^8.23.0"
 	},
   "deploy": {
-    "predeploy": "deno run -A npm:drizzle-kit push"
+    "predeploy": "deno run -A npm:drizzle-kit push",
+    "runtime": {
+      "entrypoint": "./index.ts"
+    }
   }
 }
