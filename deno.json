@@ -1,6 +1,7 @@
 {
   "imports": {
     "@types/pg": "npm:@types/pg@^8.23.1",
+    "drizzle-kit": "npm:drizzle-kit@^0.31.10",
     "drizzle-orm": "npm:drizzle-orm@^0.45.2",
     "pg": "npm:pg@^8.23.0"
   }
