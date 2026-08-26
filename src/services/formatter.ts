@@ -115,7 +115,7 @@ export class Formatter {
 			dateModified: new Date(pack.versions[pack.versions.length - 1]?.date),
 			dateReleased: new Date(pack.versions[0]?.date),
 			name: pack.name,
-			packType: pack.type,
+			packType: pack.type.replace('textura', ModCardPackType.Texture) as ModCardPackType,
 			slug: pack.name.toLowerCase().replace(/\s+/g, '-'),
 			downloadCount: -1,
 			logo: pack.icon,
