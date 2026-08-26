@@ -6,7 +6,7 @@
 		"pg": "npm:pg@^8.23.0"
 	},
 	"tasks": {
-		"predeploy": "deno run -A npm:drizzle-kit push",
+		"pre-deploy": "deno run -A npm:drizzle-kit push",
 		"start": "deno run -A ./index.ts"
 	}
 }
